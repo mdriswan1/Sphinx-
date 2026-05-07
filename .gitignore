@@ -1,0 +1,19 @@
+# Backend IDE files
+backend/.metadata/
+*.log
+*.tmp
+
+# Eclipse / OFBiz workspace
+*.metadata
+*.settings/
+
+# Node modules
+node_modules/
+
+# Build files
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
